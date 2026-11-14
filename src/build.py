@@ -68,7 +68,7 @@ c = c.replace("<figcaption>", '<p style="font-style:italic;color:#555;font-size:
 c = re.sub(r"<img ", '<img style="max-width:100%;height:auto;border-radius:6px;" ', c)
 c = c.replace("<pre><code>", '<pre style="background:#f4f1ec;padding:12px 14px;border-left:4px solid #c25e00;border-radius:6px;overflow-x:auto;white-space:pre-wrap;"><code style="font-family:Consolas,Menlo,monospace;font-size:0.9em;">')
 c = re.sub(r"<code>", '<code style="font-family:Consolas,Menlo,monospace;background:#f4f1ec;padding:1px 4px;border-radius:3px;">', c)
-c = c.replace("<table>", '<table style="border-collapse:collapse;width:100%;margin:12px 0;">')
+c = c.replace("<table>", '<div style="overflow-x:auto;" role="region" tabindex="0" aria-label="Scrollable table"><table style="border-collapse:collapse;width:100%;margin:12px 0;">').replace("</table>", "</table></div>")
 c = c.replace("<caption>", '<caption style="text-align:left;font-weight:bold;padding-bottom:6px;">')
 c = c.replace('<th scope="col">', '<th scope="col" style="border:1px solid #ccc;padding:8px;background:#f4f1ec;text-align:left;vertical-align:top;">')
 c = c.replace("<td>", '<td style="border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top;">')
