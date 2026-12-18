@@ -2,6 +2,8 @@
 
 Usage:  python src/build.py
 """
+raise SystemExit("This guide moved to https://hilaryhavens.github.io/claude-dh-guides/plugins-skills/ (repo hilaryhavens/claude-dh-guides, folder plugins-skills/). Edit and build it there.")
+
 import re
 from pathlib import Path
 
